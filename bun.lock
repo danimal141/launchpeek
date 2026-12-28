@@ -5,7 +5,7 @@
     "": {
       "dependencies": {
         "ink": "^8.0.0",
-        "plist": "^5.1.2",
+        "plist": "^6.0.2",
         "react": "^19.3.1",
         "wrap-ansi": "^10.0.1",
       },
@@ -136,7 +136,7 @@
 
     "patch-console": ["patch-console@2.0.0", "", {}, "sha512-0YNdUceMdaQwoKce1gatDScmMo5pu/tfABfnzEqeG0gtTmd7mh/WcwgUjtAeOU7N8nFFlbQBnFK2gXW5fGvmMA=="],
 
-    "plist": ["plist@5.1.2", "", { "dependencies": { "@xmldom/xmldom": "^0.9.10", "xmlbuilder": "^15.1.1" } }, "sha512-sAsRKAzFGIdewBCE1IptS7Ncvi0JTjTkFrhjwjT6dDS+R3PIrSLosErSJCfpfnpJ1v5lRh7ZLQnERZnEiUDj/A=="],
+    "plist": ["plist@6.0.2", "", { "dependencies": { "@xmldom/xmldom": "^0.9.10", "xmlbuilder": "^15.1.1" } }, "sha512-aKZHkFibXSf4PM8QD33bb9yTkGGnQR90J1qxpnBwENJDrBH0AuD7S0BUk97Dwxles9V8El94exx0mG4pRxCxmA=="],
 
     "quick-lru": ["quick-lru@7.3.0", "", {}, "sha512-k9lSsjl36EJdK7I06v7APZCbyGT2vMTsYSRX1Q2nbYmnkBqgUhRkAuzH08Ciotteu/PLJmIF2+tti7o3C/ts2g=="],
 
